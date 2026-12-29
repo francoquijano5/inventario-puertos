@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# Líneas base e informes: contienen datos de tu equipo
+base.json
+*.base.json
+ultimo-informe.txt
